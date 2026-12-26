@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+outputs/
+data/
+weights/
+*.pt
+*.onnx
+.env
+.ultralytics/
+
+Ultralytics/

@@ -1,0 +1,4 @@
+train: images/train
+val: images/val
+# Upper endpoints of the five visual ripeness bins
+names: ['100%', '80%', '60%', '40%', '20%']
